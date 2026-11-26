@@ -1,0 +1,56 @@
+# Unity 자동 생성 폴더
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE / 솔루션 파일 (Unity가 다시 만듦)
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+
+# 빌드 결과물
+*.apk
+*.aab
+*.unitypackage
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# 보고서 / PDF / 영상 (깃허브에 올리지 않음)
+*.pdf
+*.doc
+*.docx
+*.hwp
+*.hwpx
+*.ppt
+*.pptx
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+/python/report_assets/
+/python/video_clips/
+/python/make_report.py
+/python/report_*.md
+/python/results_final.md
+
+# OS
+.DS_Store
+Thumbs.db

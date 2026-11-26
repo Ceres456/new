@@ -1,0 +1,4 @@
+model_a,model_b,map,a_side,episodes,a_win,b_win,draw,timeout,a_winrate,a_ci_low,a_ci_high,a_decisive,decisive_ci_low,decisive_ci_high,a_win_as_blue,a_win_as_red,blue_win,red_win,a_accuracy,b_accuracy,a_shots_per_ep,b_shots_per_ep,avg_steps
+SELF,M12,1,0,4,1,0,0,3,0.25,0.0456,0.6994,1.0,0.2065,1.0,0,1,0,1,0.1207,0.0,14.5,8.25,236.5
+SELF,M12,1,1,4,4,0,0,0,1.0,0.5101,1.0,1.0,0.5101,1.0,2,2,2,2,0.3,0.0789,10.0,9.5,58.5
+SELF,M12,all,,8,5,0,0,3,0.625,0.3057,0.8632,1.0,0.5655,1.0,2,3,2,3,0.1939,0.0423,12.25,8.875,147.5
